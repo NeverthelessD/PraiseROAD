@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ko</string>
+	<key>CFBundleName</key>
+	<string>PraiseROAD</string>
+	<key>CFBundleDisplayName</key>
+	<string>PraiseROAD</string>
+	<key>CFBundleExecutable</key>
+	<string>PraiseROAD</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.nevertheless-d.praiseroad</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>__VERSION__</string>
+	<key>CFBundleVersion</key>
+	<string>__VERSION__</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSArchitecturePriority</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.music</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<!-- 악보 폴더가 데스크탑 · 문서 · 다운로드에 있을 때 맥이 한 번 물어봐요 -->
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>데스크탑에 있는 악보 폴더의 악보 그림을 읽어 곡 목록을 만들어요. 악보는 이 맥 밖으로 나가지 않아요.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>문서 폴더에 있는 악보 폴더의 악보 그림을 읽어 곡 목록을 만들어요. 악보는 이 맥 밖으로 나가지 않아요.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>다운로드 폴더의 악보를 읽고, 콘티 PDF를 저장할 때 써요. 악보는 이 맥 밖으로 나가지 않아요.</string>
+	<!-- 앱 화면은 이 맥 안(127.0.0.1)의 엔진에서만 불러와요 -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<!-- 엔진을 깔끔하게 끄고 나서 종료해야 해서, 시스템이 말없이 앱을 끄지 않게 해요 -->
+	<key>NSSupportsAutomaticTermination</key>
+	<false/>
+	<key>NSSupportsSuddenTermination</key>
+	<false/>
+	<key>NSHumanReadableCopyright</key>
+	<string>made by. Nevertheless_D</string>
+</dict>
+</plist>
