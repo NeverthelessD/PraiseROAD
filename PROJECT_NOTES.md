@@ -32,6 +32,11 @@
 - 포인트: 콘티 제목 아래 키 흐름(G → D → D → C → F)을 명조로 크게
 - 화면: 지난 콘티 사이드바 | 주제 입력 | 결과(주보 순서지처럼)
 
+## 릴리스
+- 2026-12-03 v1.0.0 내보냄 (맥 빌드 서버 macOS 26.7 · build=ok · smoke=ok, Vision 한글 · 코드 인식 시험 통과, 창 옮기기 M1 통과)
+  내려받기: https://github.com/NeverthelessD/PraiseROAD/raw/main/download/PraiseROAD.zip
+  ROAD 공통 기능 처음부터 포함: ⌫ · ⌘[ 뒤로 가기, 창 맨 위 잡아 옮기기(DragStrip), 자동 업데이트 · 되돌리기, 진단 정보, 사용 가이드 이미지
+
 ## 구조 (v1.0.0)
 - `app/shell/main.swift` Dock 앱 껍데기 (PaperROAD 에서 가져옴: DragStrip 52pt, 도구 막대 = 라이브러리 · 설정, 메뉴 ⌘N 새 콘티 · ⌘L 라이브러리 · ⌘, 설정, 악보 폴더 고르기 창)
 - `app/kit/praisekit.swift` 도우미: `ocr` (Vision, ko-KR+en-US, accurate, 언어 교정 끔, 긴 쪽 3200px 로 줄여 읽기), `ai-status`, `ai` (FoundationModels, macOS 26+, weak link), `selftest` (시험 악보 그림)
