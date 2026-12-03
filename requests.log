@@ -1,0 +1,96 @@
+12-03 10:00:58 [2501] GET  /api/ping              200     0ms 
+12-03 10:00:58 [2501] GET  /api/ping              200     0ms 
+12-03 10:00:59 [2501] GET  /api/ping              200     0ms 
+12-03 10:00:59 [2501] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:00:59 [2501] GET  /                      200     0ms 
+12-03 10:00:59 [2501] GET  /css/app.css           200     1ms 
+12-03 10:00:59 [2501] GET  /js/app.js             200     0ms 
+12-03 10:01:00 [2501] GET  /api/settings          200     0ms 
+12-03 10:01:00 [2501] GET  /api/conti/list        200     0ms 
+12-03 10:01:00 [2501] GET  /api/library           200     0ms 
+12-03 10:01:03 [2501] GET  /api/settings          200     0ms 
+12-03 10:01:03 [2501] POST /api/folder            200     0ms 
+12-03 10:01:12 [2501] GET  /api/library           200     0ms 
+12-03 10:01:12 [2501] GET  /api/library           200     0ms 
+12-03 10:01:12 [2501] GET  /api/song              200     0ms 
+12-03 10:01:12 [2501] POST /api/conti/make        200     1ms 
+12-03 10:01:12 [2501] POST /api/conti/pdf         200    79ms 
+12-03 10:01:13 [2501] POST /api/quit              200     0ms 
+12-03 10:01:14 [3008] GET  /api/ping              200     0ms 
+12-03 10:01:15 [3008] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:01:15 [3008] GET  /                      200     0ms 
+12-03 10:01:15 [3008] GET  /css/app.css           200     0ms 
+12-03 10:01:15 [3008] GET  /js/app.js             200     0ms 
+12-03 10:01:15 [3008] GET  /api/settings          200     0ms 
+12-03 10:01:15 [3008] GET  /api/conti/list        200     0ms 
+12-03 10:01:15 [3008] GET  /api/library           200     0ms 
+12-03 10:01:15 [3008] POST /api/conti/make        200     2ms 
+12-03 10:01:15 [3008] GET  /api/conti/list        200     0ms 
+12-03 10:01:23 [3008] POST /api/quit              200     0ms 
+12-03 10:01:24 [3203] GET  /api/ping              200     0ms 
+12-03 10:01:26 [3203] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:01:26 [3203] GET  /                      200     0ms 
+12-03 10:01:26 [3203] GET  /css/app.css           200     0ms 
+12-03 10:01:26 [3203] GET  /js/app.js             200     0ms 
+12-03 10:01:26 [3203] GET  /api/settings          200     0ms 
+12-03 10:01:26 [3203] GET  /api/conti/list        200     0ms 
+12-03 10:01:26 [3203] GET  /api/library           200     0ms 
+12-03 10:01:27 [3203] POST /api/conti/make        200     1ms 
+12-03 10:01:27 [3203] GET  /api/conti/list        200     0ms 
+12-03 10:01:34 [3203] POST /api/quit              200     0ms 
+12-03 10:01:35 [3481] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:01:35 [3481] GET  /                      200     0ms 
+12-03 10:01:35 [3481] GET  /css/app.css           200     0ms 
+12-03 10:01:35 [3481] GET  /js/app.js             200     0ms 
+12-03 10:01:35 [3481] GET  /api/settings          200     0ms 
+12-03 10:01:35 [3481] GET  /api/conti/list        200     0ms 
+12-03 10:01:35 [3481] GET  /api/library           200     0ms 
+12-03 10:01:35 [3481] GET  /api/ping              200     0ms 
+12-03 10:01:36 [3481] GET  /api/library           200     0ms 
+12-03 10:01:36 [3481] GET  /api/song              200     0ms 
+12-03 10:01:36 [3481] GET  /api/sheet             200     1ms 
+12-03 10:01:42 [3481] POST /api/quit              200     0ms 
+12-03 10:01:43 [3779] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:01:43 [3779] GET  /                      200     0ms 
+12-03 10:01:43 [3779] GET  /css/app.css           200     0ms 
+12-03 10:01:43 [3779] GET  /js/app.js             200     0ms 
+12-03 10:01:43 [3779] GET  /api/settings          200     0ms 
+12-03 10:01:43 [3779] GET  /api/conti/list        200     0ms 
+12-03 10:01:43 [3779] GET  /api/library           200     0ms 
+12-03 10:01:43 [3779] GET  /api/ping              200     0ms 
+12-03 10:01:44 [3779] GET  /api/library           200     0ms 
+12-03 10:01:44 [3779] GET  /api/song              200     0ms 
+12-03 10:01:51 [3779] POST /api/quit              200     0ms 
+12-03 10:01:52 [3850] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:01:52 [3850] GET  /                      200     0ms 
+12-03 10:01:52 [3850] GET  /css/app.css           200     0ms 
+12-03 10:01:52 [3850] GET  /js/app.js             200     0ms 
+12-03 10:01:52 [3850] GET  /api/settings          200     0ms 
+12-03 10:01:52 [3850] GET  /api/conti/list        200     0ms 
+12-03 10:01:52 [3850] GET  /api/library           200     0ms 
+12-03 10:01:52 [3850] GET  /api/ping              200     0ms 
+12-03 10:01:58 [3850] POST /api/quit              200     0ms 
+12-03 10:01:59 [4112] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:01:59 [4112] GET  /                      200     0ms 
+12-03 10:01:59 [4112] GET  /css/app.css           200     0ms 
+12-03 10:01:59 [4112] GET  /js/app.js             200     0ms 
+12-03 10:01:59 [4112] GET  /api/settings          200     0ms 
+12-03 10:01:59 [4112] GET  /api/conti/list        200     0ms 
+12-03 10:01:59 [4112] GET  /api/library           200     0ms 
+12-03 10:01:59 [4112] GET  /api/ping              200     0ms 
+12-03 10:02:14 [4393] GET  /api/ping              200     0ms 
+12-03 10:02:14 [4393] POST /api/quit              200     0ms 
+12-03 10:02:16 [4484] GET  /api/ping              200     0ms 
+12-03 10:02:16 [4484] POST /api/quit              200     0ms 
+12-03 10:02:17 [4706] GET  /api/ping              200     0ms 
+12-03 10:02:20 [4744] GET  /api/ping              200     0ms 
+12-03 10:02:20 [4744] POST /api/update/restart    200     0ms 
+12-03 10:02:21 [4770] 화면 열림 · Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) PraiseROADShell/1.0.0
+12-03 10:02:21 [4770] GET  /                      200     0ms 
+12-03 10:02:22 [4770] GET  /css/app.css           200     0ms 
+12-03 10:02:22 [4770] GET  /js/app.js             200     0ms 
+12-03 10:02:22 [4770] GET  /api/settings          200     0ms 
+12-03 10:02:22 [4770] GET  /api/conti/list        200     1ms 
+12-03 10:02:22 [4770] GET  /api/library           200     2ms 
+12-03 10:02:23 [4770] GET  /api/ping              200     0ms 
+12-03 10:02:23 [4770] POST /api/quit              200     0ms 

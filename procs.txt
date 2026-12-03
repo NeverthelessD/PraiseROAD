@@ -1,0 +1,5 @@
+--- A 실행 중
+ 2485     1 S    /Applications/PraiseROAD.app/Contents/MacOS/PraiseROAD
+ 2499  2485 S    /Users/runner/Library/Application Support/PraiseROAD/bin/praiseroad-engine
+ 2501  2499 S    /Users/runner/Library/Application Support/PraiseROAD/bin/praiseroad-engine
+--- D 종료 뒤

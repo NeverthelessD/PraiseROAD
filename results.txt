@@ -1,0 +1,31 @@
+PASS  K0 시험 악보 그림 만들기
+PASS  K1 한글 가사를 읽음 (감사)
+PASS  K2 코드를 읽음 (D/F#)
+PASS  K3 제목을 읽음 (감사의 노래)
+INFO  K4 맥 안의 AI 상태: {"available":false,"reason":"이 맥은 Apple Intelligence를 지원하지 않아요"}
+PASS  A1 앱을 열면 엔진이 준비됨
+PASS  A2 엔진이 Dock 앱 방식으로 켜짐(shell=native)
+PASS  A3 주소가 47941
+PASS  A4 화면이 앱 창(WKWebView)에서 열림
+PASS  A5 엔진이 PraiseROAD 앱의 자식 (앱 2485 → 지킴이 2499 → 엔진 2501)
+PASS  A6 엔진이 도우미를 찾음 (AI 상태 확인됨)
+PASS  L1 악보 폴더 정하기 (그림 9장)
+PASS  L2 악보를 모두 읽음 (state=done)
+PASS  L3 곡 8개 (나의소망 2장은 한 곡)
+PASS  L4 나의소망: 키 E · 2장
+INFO  L5 나의소망에서 읽은 가사: 주님께 감사드려요은혜로살아가네주님께 감사드려요은혜로살아가네 · 코드: G D/F# Em7 C Am7 D7 G D/F# Em7 C Am7 D7 G
+PASS  L5 읽은 가사에 '감사'가 있음
+PASS  L6 콘티 만들기 (4곡)
+INFO  L6 콘티: 나의소망 E / 은혜로살아가네 D / 감사의 노래 G / 주님께감사드려요 C · AI=False
+PASS  L7 악보 PDF 저장 (2026-12-06 감사와 은혜.pdf)
+PASS  B1 다시 열기 뒤에도 앱·엔진 그대로
+PASS  M1 창 맨 위를 끌면 창이 움직임 (moved 72 2)
+PASS  C1 엔진 다시 켜짐
+PASS  C2 앱은 그대로
+PASS  D1 앱·엔진 모두 꺼짐
+PASS  D2 남은 도우미 없음
+PASS  E1 앱·엔진 모두 꺼짐
+PASS  F1 남은 엔진 없음
+PASS  G1 새로 열린 앱이 엔진을 켬
+PASS  G2 앱이 새로 열림 (4732 → 4766)
+PASS  G3 앱 하나만 떠 있음
