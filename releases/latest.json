@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-03",
+  "zip": "PraiseROAD-1.0.0.zip",
+  "sha256": "fc42f025a95bf0dcfda8fc68441819efcc854ad3efd598f9ae2c846cd25e4986",
+  "size": 6188937,
+  "notes": [
+    "첫 버전: 악보 폴더 읽기 · 라이브러리 · 주제로 콘티 만들기 · 악보 PDF · 순서지 복사"
+  ]
+}
