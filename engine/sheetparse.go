@@ -164,6 +164,10 @@ func parseSheet(pages []OCRPage) SheetText {
 			if t == "" || i == titleIdx {
 				continue
 			}
+			// 둘째 쪽부터: 위쪽에 되풀이된 제목 · 작곡자는 건너뛰어요
+			if pi > 0 && l.Y < 0.18 && (normTitle(t) == normTitle(st.Title) || (st.Composer != "" && normTitle(t) == normTitle(st.Composer)) || (medH > 0 && l.H > medH*1.4)) {
+				continue
+			}
 			if m := reHymn.FindStringSubmatch(t); m != nil {
 				st.Hymn, _ = strconv.Atoi(m[1])
 				continue

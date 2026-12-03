@@ -427,7 +427,7 @@ function detailHTML() {
         <span class="k">빠르기</span><div class="seg" style="max-width:280px">${['fast', 'mid', 'slow'].map((k) => `<button type="button" class="${e.feel === k ? 'on' : ''}" data-act="e-feel" data-arg="${k}">${FEEL[k]}</button>`).join('')}</div>
         <span class="k">주제</span><div class="chips">${themeChips(e.themes)}</div>
       </div>
-      <div class="field" style="flex:1;min-height:0"><label for="e-lyrics" class="k" style="color:var(--text-2);font-weight:400">가사 (읽은 그대로 · 고칠 수 있어요)</label>
+      <div class="field"><label for="e-lyrics" class="k" style="color:var(--text-2);font-weight:400">가사 (읽은 그대로 · 고칠 수 있어요)</label>
         <textarea id="e-lyrics" class="textarea lyrics" data-e="lyrics">${esc(e.lyrics)}</textarea></div>
       <div class="actions">
         <button type="button" class="btn primary" data-act="song-confirm">${S.songDirty ? '고친 내용 저장' : '맞게 읽었어요'}</button>

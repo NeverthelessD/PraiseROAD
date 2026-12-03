@@ -64,6 +64,14 @@ func TestParseSheet(t *testing.T) {
 	if len(st.Lyrics) != 3 || !strings.Contains(st.Lyrics[1], "은혜였소") {
 		t.Fatalf("lyrics: %q", st.Lyrics)
 	}
+	p2 := sampleOCR()
+	p2.Lines = append([]OCRLine{{T: "은 혜", X: 0.45, Y: 0.02, W: 0.1, H: 0.05}, {T: "손경민", X: 0.88, Y: 0.07, W: 0.08, H: 0.02}}, p2.Lines[3:]...)
+	st2 := parseSheet([]OCRPage{sampleOCR(), p2})
+	for _, l := range st2.Lyrics {
+		if strings.Contains(l, "손경민") || l == "은혜" {
+			t.Fatalf("page 2 title/composer in lyrics: %q", st2.Lyrics)
+		}
+	}
 	s := &Song{Group: normTitle("은혜"), NameTitle: "은혜", Title: "은혜", Key: "C", NameKey: "C", Files: []SheetFile{{Rel: "은혜C.jpg"}}}
 	applyOCR(s, []OCRPage{sampleOCR()})
 	if s.Title != "은혜" || s.Status != "ok" || s.Feel != "slow" || s.Themes[0] != "은혜" {

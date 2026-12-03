@@ -248,7 +248,9 @@ body.setup .head { border-bottom: none; }
   .form-col .two { grid-template-columns: minmax(0, 1fr); }
   .song .chords { display: none; }
   .lib-list { width: 320px; }
-  .sheet-col { width: 200px; }
+  .detail { flex-direction: column; gap: var(--s4); }
+  .sheet-col { width: 100%; flex-direction: row; flex-wrap: wrap; align-items: flex-end; }
+  .sheet-thumb { width: 160px; }
   .setup-wrap { padding: var(--s6) var(--s6); gap: var(--s6); }
 }
 @media (max-width: 1000px) {
